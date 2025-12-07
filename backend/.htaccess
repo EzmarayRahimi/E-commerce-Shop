@@ -1,0 +1,6 @@
+# Allow PHP to handle CORS headers
+# No .htaccess CORS configuration needed - handled in cors.php
+
+# Optional: Enable error reporting for debugging
+# php_flag display_errors on
+# php_value error_reporting E_ALL

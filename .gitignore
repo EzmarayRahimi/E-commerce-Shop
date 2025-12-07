@@ -1,0 +1,26 @@
+# Dependencies
+frontend/node_modules/
+frontend/package-lock.json
+
+# Production build
+frontend/build/
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
